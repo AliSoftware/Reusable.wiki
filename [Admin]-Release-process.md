@@ -20,4 +20,4 @@
 
 * Run `carthage build --no-skip-current`
 * Run `carthage archive`
-* Attache the ZIP file to the GitHub Release
+* Attach the ZIP file to the GitHub Release
