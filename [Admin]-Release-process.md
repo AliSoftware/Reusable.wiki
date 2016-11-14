@@ -12,7 +12,7 @@
 
 ## Make a new GitHub Release
 
-* Got to the [GitHub Releases tab](https://github.com/AliSoftware/Reusable/tags)
+* Go to the [GitHub Releases tab](https://github.com/AliSoftware/Reusable/tags)
 * Click on "Add Release Notes" for the newly created tag
 * Copy & Paste the entries from the `CHANGELOG.md` for this version
 
