@@ -21,4 +21,4 @@
 
 * Run `carthage build --no-skip-current`
 * Run `carthage archive`
-* Attach the ZIP file to the GitHub Release
+* Attach the ZIP file to the [GitHub Release](https://github.com/AliSoftware/Reusable/releases/latest)
