@@ -3,7 +3,7 @@
 * Update the pod version in `Reusable.podspec`
 * Check the [CHANGELOG entries](https://github.com/AliSoftware/Reusable/blob/master/CHANGELOG.md)
 * Update the pod used by the sample project: `cd Example && pod update Reusable`
-* Test that the sample project still works, by opening it in Xcode 8 and running it
+* Test that the sample project still works, by opening it in Xcode and running it
 * Commit all changes and tag
 
 ## Publish to CocoaPods
