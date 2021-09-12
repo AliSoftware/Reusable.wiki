@@ -22,5 +22,5 @@
 ## Create the Carthage binary
 
 * Run `bundle exec rake carthage:build`.
-* Zip the `xcframework`: `zip Reusable.xcframework.zip Carthage/Build/Reusable.xcframework`.
+* Zip the `.xcframework` (`cd Carthage/Build && zip -r Reusable.xcframework.zip Reusable.xcframework`).
 * Attach the ZIP file to the [GitHub Release](https://github.com/AliSoftware/Reusable/releases/latest).
